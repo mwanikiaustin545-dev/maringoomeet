@@ -1,4 +1,4 @@
-const APP_ID = "YOUR-APP-ID"
+const APP_ID = "8012c26069b54d95a247a4fc367525e4"
 
 let uid = sessionStorage.getItem('uid')
 if(!uid){
